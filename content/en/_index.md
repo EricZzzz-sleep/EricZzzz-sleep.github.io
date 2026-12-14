@@ -1,7 +1,7 @@
 ---
 title: ''
 summary: ''
-date: 2026-06-15
+date: 2026-12-14
 type: landing
 translationKey: home
 
@@ -14,12 +14,13 @@ sections:
         <section class="home-hero">
           <div class="hero-copy">
             <img class="hero-avatar" src="/uploads/bio-raccoon.jpg" alt="Illustration of a raccoon using a laptop" width="658" height="658" decoding="async">
-            <p class="eyebrow">Computer Science · Algorithms · AI Tools</p>
+            <p class="eyebrow">Computer Science · AI Memory · Full-Stack Systems</p>
             <h1>Eric Zuo</h1>
-            <p class="hero-role">BMath Computer Science student at the University of Waterloo.</p>
-            <p class="hero-summary">I build practical software for course planning, with a focus on competitive programming, full-stack systems, and LLM-assisted workflows.</p>
+            <p class="hero-role">BCS Computer Science student at the University of Waterloo.</p>
+            <p class="hero-summary">I build local-first AI developer tools at <a href="https://github.com/Memoryport" target="_blank" rel="noopener">Memoryport</a> and ship full-stack hackathon prototypes with <a href="https://github.com/ItsMyHack" target="_blank" rel="noopener">It's MyHack!</a> (4× winners in 2 weeks), with roots in competitive mathematics and algorithms.</p>
             <div class="hero-actions">
-              <a class="btn-primary" href="/uploads/chenghao-zuo-cv-en.pdf"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6"></path><path d="M12 18v-6"></path><path d="m9 15 3 3 3-3"></path></svg>Download CV</a>
+              <a class="btn-primary" href="/uploads/chenghao-zuo-cv-en.pdf" download="Chenghao-Zuo-Resume.pdf"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6"></path><path d="M12 18v-6"></path><path d="m9 15 3 3 3-3"></path></svg>Download Resume</a>
+              <a class="btn-secondary" href="/resume/">View Resume</a>
               <nav class="hero-socials" aria-label="Social links">
                 <a class="social-icon" href="mailto:chenghaozuo18@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg></a>
                 <a class="social-icon" href="https://github.com/EricZzzz-sleep" target="_blank" rel="noopener" aria-label="GitHub"><svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.4-4-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.3-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.3 4.9 18.3 5.2 18.3 5.2c.6 1.7.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.4 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"></path></svg></a>
@@ -33,9 +34,9 @@ sections:
               <article class="education-item is-current">
                 <div>
                   <h2>University of Waterloo</h2>
-                  <p>BMath in Computer Science</p>
+                  <p>BCS in Computer Science</p>
                 </div>
-                <span>Sep 2026 - Now</span>
+                <span>Expected Grad 2031</span>
               </article>
             </div>
           </aside>
@@ -52,23 +53,24 @@ sections:
           <div class="info-panel">
             <p class="section-kicker">Focus</p>
             <h2>What I work on</h2>
-            <p>I like building tools where algorithms, product thinking, and AI workflows meet. Most recently I built SeedFlow, a seed inventory and order management system, at CommuniHacks 2026.</p>
+            <p>I build tools where algorithms, product engineering, and AI workflows meet. At <a href="https://github.com/Memoryport" target="_blank" rel="noopener">Memoryport</a>, I co-authored <strong>ctxport</strong> and an empirical study on cross-assistant AI memory loss. With <a href="https://github.com/ItsMyHack" target="_blank" rel="noopener">It's MyHack!</a>, our team won <strong>CIVIC Hack 2026</strong> (Exodus) and swept 1st, 2nd &amp; 3rd place at <strong>K-Dub Hacks 2026</strong> (Stasis, DataNexus, CivicVerse).</p>
             <div class="chip-row">
-              <span>Algorithms</span>
-              <span>Competitive Programming</span>
-              <span>Django</span>
-              <span>REST APIs</span>
-              <span>OpenAI API</span>
-              <span>AI-assisted Development</span>
+              <span>Python</span>
+              <span>TypeScript</span>
+              <span>FastAPI</span>
+              <span>React</span>
+              <span>SQLite / MCP</span>
+              <span>AI Workflows</span>
             </div>
           </div>
           <div class="info-panel awards-panel">
             <p class="section-kicker">Selected awards</p>
-            <h2>Academic highlights</h2>
+            <h2>Highlights</h2>
             <ul class="award-list">
+              <li><strong>4× Hackathon Winner (It's MyHack!)</strong><span>K-Dub Hacks 1st/2nd/3rd Sweep &amp; CIVIC Hack, 2026</span></li>
               <li><strong>Canadian Mathematical Olympiad</strong><span>Participant, 2026</span></li>
               <li><strong>Asian Pacific Mathematical Olympiad</strong><span>Canada Representative, 2026</span></li>
-              <li><strong>COMC</strong><span>Gold Champion, 2026</span></li>
+              <li><strong>COMC &amp; USACO</strong><span>COMC Gold Champion · USACO Gold, 2026</span></li>
               <li><strong>USAJMO</strong><span>Honorable Mention, 2024</span></li>
             </ul>
           </div>
@@ -79,7 +81,7 @@ sections:
   - block: content-collection
     content:
       title: Selected Projects
-      text: Software and AI projects with a practical academic focus.
+      text: Open-source AI tools, research, and hackathon winners from Memoryport and It's MyHack!.
       filters:
         folders:
           - projects

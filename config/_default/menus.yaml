@@ -9,3 +9,6 @@ main:
   - name: Projects
     url: projects/
     weight: 30
+  - name: Resume
+    url: resume/
+    weight: 40

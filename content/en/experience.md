@@ -1,13 +1,11 @@
 ---
 title: 'Experience'
-date: 2023-10-24
+date: 2026-12-14
 type: landing
 translationKey: experience
 
 design:
   spacing: '5rem'
-
-# Note: `username` refers to the user's folder name in `content/authors/`
 
 # Page sections
 sections:
@@ -27,9 +25,19 @@ sections:
                 <p>Achieved Master rank on Codeforces, building strength in data structures, graph algorithms, dynamic programming, mathematical problem solving, contest debugging, and time-constrained execution.</p>
               </article>
               <article class="experience-entry">
+                <span>January 2026</span>
+                <h2>CMS Winter Training Camp</h2>
+                <p>Selected for intensive olympiad training across 4 subjects (algebra, combinatorics, geometry, and number theory), presenting and defending proof-based solutions to instructors and peers.</p>
+              </article>
+              <article class="experience-entry">
                 <span>June 2025</span>
-                <h2>Stanford University Mathematics Camp</h2>
-                <p>Studied advanced undergraduate-level mathematics including abstract algebra, combinatorics, and number theory through rigorous proof-based problem sets.</p>
+                <h2>Stanford University Mathematics Camp (SUMaC)</h2>
+                <p>Studied advanced algebra and number theory through intensive lectures and proof-based problem sets, moving from examples and conjectures to general proofs.</p>
+              </article>
+              <article class="experience-entry">
+                <span>May 2025</span>
+                <h2>University of Waterloo EMACS Mathematics Camp</h2>
+                <p>Explored university-level mathematics beyond the high-school curriculum through lectures and proof-based problem-solving sessions.</p>
               </article>
               <article class="experience-entry">
                 <span>February 2025</span>
@@ -43,15 +51,15 @@ sections:
             <h1>Technical toolkit</h1>
             <div class="skill-cluster">
               <h2>Programming</h2>
-              <div class="chip-row"><span>Python</span><span>C++</span><span>Java</span><span>JavaScript</span><span>HTML</span></div>
+              <div class="chip-row"><span>Python</span><span>C++</span><span>TypeScript</span><span>JavaScript</span><span>Java</span><span>HTML</span><span>SQL</span></div>
             </div>
             <div class="skill-cluster">
-              <h2>Tools & platforms</h2>
-              <div class="chip-row"><span>Git</span><span>Linux</span><span>Docker</span><span>Django</span><span>REST APIs</span></div>
+              <h2>Tools &amp; platforms</h2>
+              <div class="chip-row"><span>Git</span><span>Linux</span><span>Docker</span><span>FastAPI</span><span>Django</span><span>React</span><span>Next.js</span><span>SQLite</span><span>Cloudflare Workers</span><span>REST APIs</span></div>
             </div>
             <div class="skill-cluster">
               <h2>AI workflow</h2>
-              <div class="chip-row"><span>OpenAI API</span><span>LLM Apps</span><span>Prompt Engineering</span><span>AI-assisted Development</span></div>
+              <div class="chip-row"><span>OpenAI API</span><span>MCP Servers</span><span>LLM Apps</span><span>Prompt Engineering</span><span>AI-assisted Development</span></div>
             </div>
           </aside>
         </section>
@@ -67,6 +75,11 @@ sections:
             <p class="section-kicker">Recognition</p>
             <h1>Awards</h1>
             <div class="resume-award-list">
+              <article class="resume-award-card">
+                <h2>4× Hackathon Winner (It's MyHack!)</h2>
+                <span>K-Dub Hacks (1st, 2nd &amp; 3rd Sweep) &amp; CIVIC Hack · 2026</span>
+                <p>Won CIVIC Hack 2026 with Exodus and swept 1st, 2nd &amp; 3rd at K-Dub Hacks 2026 with Stasis, DataNexus, and CivicVerse.</p>
+              </article>
               <article class="resume-award-card">
                 <h2>Canadian Mathematical Olympiad Participant</h2>
                 <span>CMO · 2026</span>

@@ -11,13 +11,17 @@ name:
 postnominals: []
 status:
   icon: ''
-role: BMath Computer Science student at the University of Waterloo
+role: BCS Computer Science student at the University of Waterloo
 bio: |
-  Eric Zuo is a Computer Science student in the University of Waterloo's Bachelor of Mathematics program. He works on competitive programming, mathematics, full-stack web platforms, and AI-assisted developer tools.
+  Eric Zuo (Chenghao Zuo) is a Computer Science student at the University of Waterloo. He builds local-first AI developer tools at Memoryport (ctxport) and ships full-stack hackathon projects with It's MyHack! (4× winners in 2 weeks), with roots in competitive mathematics and algorithms.
 
 affiliations:
   - name: University of Waterloo
     url: https://uwaterloo.ca/
+  - name: Memoryport
+    url: https://github.com/Memoryport
+  - name: It's MyHack!
+    url: https://github.com/ItsMyHack
 
 links:
   - icon: at-symbol
@@ -29,17 +33,17 @@ links:
     url: https://www.linkedin.com/in/chenghao-zuo
 
 interests:
+  - AI Memory & Developer Tools
+  - Full-stack Web Systems
   - Competitive Programming
   - Algorithms and Data Structures
-  - Full-stack Web Development
-  - LLM Applications
   - Mathematics
 
 education:
-  - degree: BMath in Computer Science
+  - degree: BCS in Computer Science
     institution: University of Waterloo
     start: 2026-09-01
-    summary: Sep 2026 - Now
+    summary: Expected Grad 2031
 
 experience:
   - role: Codeforces Master
@@ -51,21 +55,40 @@ experience:
       - Algorithms
       - Competitive Programming
       - Problem Solving
+  - role: CMS Winter Training Camp
+    org: Canadian Mathematical Society
+    start: 2026-01-01
+    end: 2026-01-31
+    summary: |
+      Selected for intensive olympiad training across 4 subjects: algebra, combinatorics, geometry, and number theory. Presented solutions and defended reasoning to instructors and peers.
+    tags:
+      - Mathematics
+      - Proofs
+      - Olympiad
   - role: Stanford University Mathematics Camp (SUMaC)
     org: Stanford University
     start: 2025-06-01
     end: 2025-06-30
     summary: |
-      Studied advanced undergraduate-level mathematics including abstract algebra, combinatorics, and number theory. Completed rigorous proof-based problem sets and collaborated with students from competitive international backgrounds.
+      Studied advanced algebra and number theory through intensive lectures and proof-based problem sets, collaborating with peers to develop general proofs.
     tags:
       - Mathematics
       - Proofs
       - Number Theory
+  - role: University of Waterloo EMACS Mathematics Camp
+    org: University of Waterloo
+    start: 2025-05-01
+    end: 2025-05-31
+    summary: |
+      Explored university-level mathematics through lectures and proof-based problem-solving sessions beyond the high-school curriculum.
+    tags:
+      - Mathematics
+      - Proofs
   - role: Problem Setter and Tester
     org: 'DMOJ: Modern Online Judge'
     start: 2025-02-01
     summary: |
-      Designed and tested competitive programming problems involving algorithms and data structures. Created input generators, validators, and stress tests to ensure correctness and edge-case robustness, and collaborated with contest organizers on problem quality and editorial clarity.
+      Designed and tested competitive programming problems involving algorithms and data structures. Created input generators, validators, and stress tests to ensure correctness and edge-case robustness.
     tags:
       - Problem Setting
       - Testing
@@ -78,11 +101,15 @@ skills:
         level: 5
       - label: C++
         level: 5
-      - label: Java
+      - label: TypeScript
         level: 4
       - label: JavaScript
         level: 4
+      - label: Java
+        level: 4
       - label: HTML
+        level: 4
+      - label: SQL
         level: 4
   - name: Tools & Technologies
     items:
@@ -92,7 +119,17 @@ skills:
         level: 4
       - label: Docker
         level: 4
+      - label: FastAPI
+        level: 4
       - label: Django
+        level: 4
+      - label: React
+        level: 4
+      - label: Next.js
+        level: 4
+      - label: SQLite
+        level: 4
+      - label: Cloudflare Workers
         level: 4
       - label: REST APIs
         level: 4
@@ -101,6 +138,8 @@ skills:
   - name: AI & Workflow
     items:
       - label: LLM application development
+        level: 5
+      - label: MCP servers
         level: 4
       - label: Prompt engineering
         level: 4
@@ -114,8 +153,13 @@ languages:
     level: 5
   - name: Chinese
     level: 5
+  - name: Spanish
+    level: 3
 
 awards:
+  - title: 4× Hackathon Winner (It's MyHack!)
+    awarder: K-Dub Hacks (1st, 2nd & 3rd Sweep) & CIVIC Hack
+    date: '2026-11-29'
   - title: Canadian Mathematical Olympiad Participant
     awarder: CMO
     date: '2026-01-01'

@@ -234,9 +234,72 @@
   .home-hero,
   .home-section-grid,
   .experience-split,
-  .experience-awards-languages {
+  .experience-awards-languages,
+  .resume-page {
     width: min(94vw, 76rem);
     margin: 0 auto;
+  }
+
+  .org-showcase {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero-summary a,
+  .info-panel p a {
+    color: var(--ez-accent-2);
+    font-weight: 650;
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+  }
+
+  .resume-panel {
+    display: grid;
+    gap: 1.5rem;
+  }
+
+  .resume-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.25rem;
+  }
+
+  .resume-header h1 {
+    margin: 0;
+    color: var(--ez-ink);
+    font-size: clamp(1.8rem, 3.2vw, 2.55rem);
+    line-height: 1.1;
+  }
+
+  .resume-header p {
+    margin: 0.55rem 0 0;
+    max-width: 44rem;
+  }
+
+  .resume-actions {
+    margin-top: 0;
+  }
+
+  .resume-embed-wrap {
+    overflow: hidden;
+    border: 1px solid var(--ez-border);
+    border-radius: 0.65rem;
+    background: #f8fafc;
+  }
+
+  .resume-pdf-frame {
+    display: block;
+    width: 100%;
+    height: clamp(44rem, 84vh, 66rem);
+    border: 0;
+    background: #ffffff;
+  }
+
+  .resume-fallback {
+    padding: 1.5rem;
+    margin: 0;
+    text-align: center;
   }
 
   .home-hero {
@@ -743,10 +806,16 @@
   @media (max-width: 900px) {
     .home-hero,
     .home-section-grid,
+    .org-showcase,
     .experience-split,
-    .experience-awards-languages {
+    .experience-awards-languages,
+    .resume-page {
       grid-template-columns: 1fr;
       width: min(92vw, 42rem);
+    }
+
+    .resume-pdf-frame {
+      height: 36rem;
     }
 
     #section-markdown .max-w-prose,
