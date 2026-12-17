@@ -36,6 +36,6 @@ Instead of relying on an assistant to summarize itself, ctxport parses each plat
 **Where Personal Memory Is Lost Between AI Assistants: a Structured Memory That Recalls More, and Wins When the Budget Allows**
 *Ray Tian & Eric Zuo (University of Waterloo)*
 
-We decompose end-to-end accuracy after assistant migration into three exact loss stages — **extraction**, **budget**, and **reading** — and evaluate a coverage-checked hierarchical distillation method (`CHMD`) across five publicly pre-registered, hash-logged studies (replicated on 160+ synthetic personas, with comparisons against LoCoMo and LongMemEval). At a 4,000-character budget, the budget-adaptive structured memory outperforms LLM summaries by **+5.3 pp** on symmetric score (*p* = 0.003, 95% CI [+1.9, +8.7]) and **+5.5 pp** on accuracy with the same wrong-answer rate.
+We decompose end-to-end accuracy after assistant migration into three exact loss stages — **extraction**, **budget**, and **reading** — and evaluate a coverage-checked hierarchical distillation method (`CHMD`) across five pre-registered studies on held-out synthetic personas, the last two publicly time-stamped before their data existed, with comparisons on LoCoMo and LongMemEval. In the final study (100 new personas, 4,000-character budget), the budget-adaptive structured memory outperforms LLM summaries by **+5.3 pp** on symmetric score (*p* = 0.003, 95% CI [+1.9, +8.7]) and **+5.5 pp** on accuracy with the same wrong-answer rate.
 
 **Tech:** Python · SQLite FTS5 · MCP · Browser Extension · LaTeX / Pre-registered Benchmarks
