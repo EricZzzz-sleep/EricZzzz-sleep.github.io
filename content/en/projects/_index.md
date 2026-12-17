@@ -22,12 +22,13 @@ sections:
             </div>
           </div>
           <div class="info-panel">
-            <p class="section-kicker">Hackathon Team · 4× Winners in 2 Weeks</p>
+            <p class="section-kicker">Hackathon Team · CIVIC Hack 2026 Winners</p>
             <h2>It's MyHack!</h2>
-            <p>University of Waterloo hackathon team shipping full-stack prototypes with live demos in a single weekend — CIVIC Hack 2026 winners and a 1st, 2nd &amp; 3rd podium sweep at K-Dub Hacks 2026.</p>
+            <p>University of Waterloo hackathon team shipping full-stack prototypes with live demos, including Exodus, the CIVIC Hack 2026 winner, and SeedFlow, built at CommuniHacks 2026.</p>
             <div class="hero-actions">
               <a class="btn-primary" href="https://github.com/ItsMyHack" target="_blank" rel="noopener">GitHub Org</a>
-              <a class="btn-secondary" href="https://github.com/ItsMyHack/exodus" target="_blank" rel="noopener">Exodus</a>
+              <a class="btn-secondary" href="https://github.com/ItsMyHack/exodus" target="_blank" rel="noopener">Exodus Repo</a>
+              <a class="btn-secondary" href="https://github.com/ItsMyHack/Seedtrack" target="_blank" rel="noopener">SeedFlow Repo</a>
             </div>
           </div>
         </section>
@@ -37,14 +38,14 @@ sections:
   - block: content-collection
     content:
       title: Selected Projects
-      text: Open-source tools, research prototypes, and hackathon winners from Memoryport and It's MyHack!.
+      text: Open-source tools, formalized mathematics, and hackathon projects.
       filters:
         folders:
           - projects
     design:
       view: article-grid
       fill_image: false
-      columns: 3
+      columns: 2
       show_date: false
       show_read_time: false
       show_read_more: false

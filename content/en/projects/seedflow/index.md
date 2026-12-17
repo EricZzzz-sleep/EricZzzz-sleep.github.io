@@ -14,6 +14,7 @@ links:
     name: Live Demo
   - type: code
     url: https://github.com/ItsMyHack/Seedtrack
+    name: GitHub Repo
   - type: custom
     url: https://github.com/ItsMyHack
     name: It's MyHack!

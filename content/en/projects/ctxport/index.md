@@ -11,6 +11,7 @@ tags:
 links:
   - type: code
     url: https://github.com/Memoryport/ctxport
+    name: GitHub Repo
   - type: project
     url: https://github.com/Memoryport
     name: Memoryport Org

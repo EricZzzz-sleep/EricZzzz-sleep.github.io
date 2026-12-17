@@ -51,7 +51,7 @@ sections:
             <h1>Technical toolkit</h1>
             <div class="skill-cluster">
               <h2>Programming</h2>
-              <div class="chip-row"><span>Python</span><span>C++</span><span>TypeScript</span><span>JavaScript</span><span>Java</span><span>HTML</span><span>SQL</span></div>
+              <div class="chip-row"><span>Python</span><span>C++</span><span>TypeScript</span><span>JavaScript</span><span>Java</span><span>HTML</span><span>SQL</span><span>Lean 4</span></div>
             </div>
             <div class="skill-cluster">
               <h2>Tools &amp; platforms</h2>
@@ -76,9 +76,9 @@ sections:
             <h1>Awards</h1>
             <div class="resume-award-list">
               <article class="resume-award-card">
-                <h2>4× Hackathon Winner (It's MyHack!)</h2>
-                <span>K-Dub Hacks (1st, 2nd &amp; 3rd Sweep) &amp; CIVIC Hack · 2026</span>
-                <p>Won CIVIC Hack 2026 with Exodus and swept 1st, 2nd &amp; 3rd at K-Dub Hacks 2026 with Stasis, DataNexus, and CivicVerse.</p>
+                <h2>CIVIC Hack Winner</h2>
+                <span>CIVIC Hack · 2026</span>
+                <p>Won with Exodus, an interactive 3D map of Toronto that explains City Council decisions, built with It's MyHack!.</p>
               </article>
               <article class="resume-award-card">
                 <h2>Canadian Mathematical Olympiad Participant</h2>

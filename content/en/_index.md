@@ -17,7 +17,7 @@ sections:
             <p class="eyebrow">Computer Science · AI Memory · Full-Stack Systems</p>
             <h1>Eric Zuo</h1>
             <p class="hero-role">BCS Computer Science student at the University of Waterloo.</p>
-            <p class="hero-summary">I build local-first AI developer tools at <a href="https://github.com/Memoryport" target="_blank" rel="noopener">Memoryport</a> and ship full-stack hackathon prototypes with <a href="https://github.com/ItsMyHack" target="_blank" rel="noopener">It's MyHack!</a> (4× winners in 2 weeks), with roots in competitive mathematics and algorithms.</p>
+            <p class="hero-summary">I build local-first AI developer tools at <a href="https://github.com/Memoryport" target="_blank" rel="noopener">Memoryport</a> and ship full-stack hackathon prototypes with <a href="https://github.com/ItsMyHack" target="_blank" rel="noopener">It's MyHack!</a> (CIVIC Hack 2026 winners), with roots in competitive mathematics and algorithms.</p>
             <div class="hero-actions">
               <a class="btn-primary" href="/uploads/chenghao-zuo-cv-en.pdf" download="Chenghao-Zuo-Resume.pdf"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6"></path><path d="M12 18v-6"></path><path d="m9 15 3 3 3-3"></path></svg>Download Resume</a>
               <a class="btn-secondary" href="/resume/">View Resume</a>
@@ -53,13 +53,14 @@ sections:
           <div class="info-panel">
             <p class="section-kicker">Focus</p>
             <h2>What I work on</h2>
-            <p>I build tools where algorithms, product engineering, and AI workflows meet. At <a href="https://github.com/Memoryport" target="_blank" rel="noopener">Memoryport</a>, I co-authored <strong>ctxport</strong> and an empirical study on cross-assistant AI memory loss. With <a href="https://github.com/ItsMyHack" target="_blank" rel="noopener">It's MyHack!</a>, our team won <strong>CIVIC Hack 2026</strong> (Exodus) and swept 1st, 2nd &amp; 3rd place at <strong>K-Dub Hacks 2026</strong> (Stasis, DataNexus, CivicVerse).</p>
+            <p>I build tools where algorithms, product engineering, and AI workflows meet. At <a href="https://github.com/Memoryport" target="_blank" rel="noopener">Memoryport</a>, I co-authored <strong>ctxport</strong> and an empirical study on cross-assistant AI memory loss. With <a href="https://github.com/ItsMyHack" target="_blank" rel="noopener">It's MyHack!</a>, our team won <strong>CIVIC Hack 2026</strong> (Exodus). In <a href="https://github.com/EricZzzz-sleep/LEAN-Lab" target="_blank" rel="noopener">LEAN-Lab</a>, I am formalizing Waterloo's MATH 147 in <strong>Lean 4</strong>.</p>
             <div class="chip-row">
               <span>Python</span>
               <span>TypeScript</span>
               <span>FastAPI</span>
               <span>React</span>
               <span>SQLite / MCP</span>
+              <span>Lean 4</span>
               <span>AI Workflows</span>
             </div>
           </div>
@@ -67,7 +68,7 @@ sections:
             <p class="section-kicker">Selected awards</p>
             <h2>Highlights</h2>
             <ul class="award-list">
-              <li><strong>4× Hackathon Winner (It's MyHack!)</strong><span>K-Dub Hacks 1st/2nd/3rd Sweep &amp; CIVIC Hack, 2026</span></li>
+              <li><strong>CIVIC Hack Winner</strong><span>Exodus, with It's MyHack!, 2026</span></li>
               <li><strong>Canadian Mathematical Olympiad</strong><span>Participant, 2026</span></li>
               <li><strong>Asian Pacific Mathematical Olympiad</strong><span>Canada Representative, 2026</span></li>
               <li><strong>COMC &amp; USACO</strong><span>COMC Gold Champion · USACO Gold, 2026</span></li>
@@ -81,7 +82,7 @@ sections:
   - block: content-collection
     content:
       title: Selected Projects
-      text: Open-source AI tools, research, and hackathon winners from Memoryport and It's MyHack!.
+      text: Open-source AI tools, formalized mathematics, and hackathon projects.
       filters:
         folders:
           - projects

@@ -13,7 +13,7 @@ status:
   icon: ''
 role: BCS Computer Science student at the University of Waterloo
 bio: |
-  Eric Zuo (Chenghao Zuo) is a Computer Science student at the University of Waterloo. He builds local-first AI developer tools at Memoryport (ctxport) and ships full-stack hackathon projects with It's MyHack! (4× winners in 2 weeks), with roots in competitive mathematics and algorithms.
+  Eric Zuo (Chenghao Zuo) is a Computer Science student at the University of Waterloo. He builds local-first AI developer tools at Memoryport (ctxport) and ships full-stack hackathon projects with It's MyHack! (CIVIC Hack 2026 winners), with roots in competitive mathematics and algorithms.
 
 affiliations:
   - name: University of Waterloo
@@ -157,9 +157,9 @@ languages:
     level: 3
 
 awards:
-  - title: 4× Hackathon Winner (It's MyHack!)
-    awarder: K-Dub Hacks (1st, 2nd & 3rd Sweep) & CIVIC Hack
-    date: '2026-11-29'
+  - title: CIVIC Hack Winner
+    awarder: CIVIC Hack
+    date: '2026-11-28'
   - title: Canadian Mathematical Olympiad Participant
     awarder: CMO
     date: '2026-01-01'
