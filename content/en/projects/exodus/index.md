@@ -1,6 +1,6 @@
 ---
 title: Exodus
-summary: CIVIC Hack 2026 Winner — Interactive 3D map of Toronto explaining City Council decisions in plain language, with every claim quote-verified against official records.
+summary: CIVIC Hack 2026 Winner — Interactive 3D map of Toronto explaining City Council decisions in plain language, with every supporting quote matched word for word against City records.
 date: 2026-11-28
 translationKey: project-exodus
 tags:
@@ -25,7 +25,7 @@ links:
 ## Key Features
 
 - **Interactive 3D Toronto map:** Explore civic decisions across day, dusk, and night views with each proposed building rendered storey by storey beside existing structures, plus guided tours, WASD flying, and a driveable toy-car mode.
-- **Build-time verbatim quote verification:** Every plain-language claim is linked to its exact quoted passage, official PDF document, and date. The build pipeline (`npm run data`) fails and refuses to publish if any quote cannot be found word for word in its source.
+- **Build-time verbatim quote verification:** Every plain-language claim is linked to its exact quoted passage, official City source (report PDF or web page), and date. The build pipeline (`npm run data`) fails and refuses to publish if any quote cannot be found word for word in its source.
 - **Clear decision stage tracking:** Separates staff advice, committee review, and final City Council votes, while surfacing only official public comment opportunities without fabricating deadlines.
 - **Accessible & multilingual UI:** Supports English, Français, and 中文 interfaces, audio read-aloud, calendar export, ward lookup by address, and offline viewing.
 
